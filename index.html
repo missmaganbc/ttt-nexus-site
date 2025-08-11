@@ -22,6 +22,229 @@
 </head>
 <body class="bg-gray-100 text-gray-800 antialiased">
     <!-- Header -->
-    <!-- ... (rest of your code unchanged) ... -->
+    <header class="bg-white bg-opacity-80 backdrop-blur-md sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="http://googleusercontent.com/file_content/1" onerror="this.onerror=null; this.src='https://placehold.co/150x50/f3f4f6/111827?text=TTT+Nexus';" alt="TTT Nexus Logo" class="h-10">
+            </div>
+            <!-- Navigation Links (Hidden on mobile) -->
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">About</a>
+                <a href="#tournament" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Tournament</a>
+                <a href="#wellness" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Wellness</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Contact</a>
+                <a href="#" class="px-5 py-2 text-sm font-semibold text-white bg-gray-900 rounded-full hover:bg-gray-700 transition-colors duration-300 shadow-lg">Register Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-gradient min-h-screen flex items-center justify-center text-center px-6 py-20">
+            <div class="max-w-4xl space-y-6">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 leading-tight animate-fade-in">
+                    The Ultimate Grid Showdown
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 max-w-2xl mx-auto">
+                    Join us for the 4th annual IRL TTT Nexus tournament, a celebration of connection and competition.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4 pt-4">
+                    <a href="#tournament" class="px-8 py-4 text-lg font-bold text-white bg-gray-900 rounded-full hover:bg-gray-700 transition-transform transform hover:scale-105 shadow-xl">
+                        View Tournament Details
+                    </a>
+                    <a href="#" class="px-8 py-4 text-lg font-bold text-gray-900 border-2 border-gray-900 rounded-full hover:bg-gray-900 hover:text-white transition-colors transform hover:scale-105">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="bg-white py-20 px-6">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center space-y-4 mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">Our Story</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                        From a humble virtual event to a statewide phenomenon.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                            TTT Nexus accidentally launched in April 2020 as a virtual community event to combat isolation and foster connection. We brought people together during a time of social distancing, and the response was overwhelming.
+                        </p>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            By 2023, TTT Nexus became a full-scale statewide phenomenon, hosting in-person tournaments and integrating wellness into our events. We've built a community that values both competition and well-being.
+                        </p>
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="https://placehold.co/500x350/E5E7EB/4B5563?text=Community+Photo" alt="Community gathering" class="rounded-lg shadow-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tournament Details Section -->
+        <section id="tournament" class="bg-gray-100 py-20 px-6">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center space-y-4 mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">4th Annual IRL Tournament</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                        Get ready for the biggest showdown yet!
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white p-8 rounded-lg shadow-xl border border-gray-200">
+                        <h3 class="text-2xl font-bold text-gray-700 mb-2">Dates</h3>
+                        <p class="text-xl text-gray-600">March 7th & 8th</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-xl border border-gray-200">
+                        <h3 class="text-2xl font-bold text-gray-700 mb-2">Location</h3>
+                        <p class="text-xl text-gray-600">Standard Stadium</p>
+                        <p class="text-sm text-gray-500 mt-2">625 Nelson Rd, Stanford, CA 94305</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-xl border border-gray-200">
+                        <h3 class="text-2xl font-bold text-gray-700 mb-2">Event Type</h3>
+                        <p class="text-xl text-gray-600">In-person (IRL)</p>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block px-10 py-4 text-lg font-bold text-white bg-gray-900 rounded-full hover:bg-gray-700 transition-transform transform hover:scale-105 shadow-xl">
+                        Register for the Tournament
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wellness Integration Section -->
+        <section id="wellness" class="bg-white py-20 px-6">
+            <div class="container mx-auto max-w-6xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Wellness Integration</h2>
+                <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+                    At TTT Nexus, we believe a healthy mind is key to victory. Our tournaments are designed to promote mental and physical well-being alongside friendly competition.
+                </p>
+            </div>
+        </section>
+
+        <!-- Gemini API Integration: TTT Strategy Hub -->
+        <section id="strategy-hub" class="bg-gray-100 py-20 px-6">
+            <div class="container mx-auto max-w-4xl">
+                <div class="text-center space-y-4 mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">✨ TTT Strategy Hub ✨</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                        Ask a question about Tic-Tac-Toe strategy and get expert tips from our AI assistant!
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-xl border border-gray-200">
+                    <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                        <textarea id="strategy-prompt" rows="3" class="flex-grow p-4 bg-gray-200 text-gray-800 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 placeholder-gray-500" placeholder="e.g., What is the best opening move?"></textarea>
+                        <button id="generate-button" class="px-6 py-3 text-lg font-bold text-white bg-gray-900 rounded-lg hover:bg-gray-700 transition-colors duration-300 flex-shrink-0">
+                            Get Strategy ✨
+                        </button>
+                    </div>
+                    <div id="strategy-output" class="mt-8 p-4 bg-gray-200 rounded-lg border border-gray-300 hidden">
+                        <div id="loading-indicator" class="text-center text-gray-700 hidden">
+                            <svg class="animate-spin h-8 w-8 text-gray-700 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                            <p class="mt-2 text-sm">Generating strategy...</p>
+                        </div>
+                        <p id="strategy-text" class="text-gray-800 leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white py-20 px-6">
+            <div class="container mx-auto max-w-6xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-8">
+                    Have questions? We'd love to hear from you.
+                </p>
+                <a href="mailto:info@tttnexus.live" class="inline-block px-8 py-3 text-lg font-semibold text-white bg-gray-900 rounded-full hover:bg-gray-700 transition-colors">
+                    info@tttnexus.live
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8 px-6">
+        <div class="container mx-auto text-center text-gray-500">
+            <p>&copy; 2025 TTT Nexus. All rights reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-gray-900 transition-colors"><img src="https://placehold.co/24x24/FFFFFF/111827?text=F" alt="Facebook" class="rounded-full"></a>
+                <a href="#" class="hover:text-gray-900 transition-colors"><img src="https://placehold.co/24x24/FFFFFF/111827?text=T" alt="Twitter" class="rounded-full"></a>
+                <a href="#" class="hover:text-gray-900 transition-colors"><img src="https://placehold.co/24x24/FFFFFF/111827?text=I" alt="Instagram" class="rounded-full"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('generate-button').addEventListener('click', async () => {
+            const promptInput = document.getElementById('strategy-prompt');
+            const outputDiv = document.getElementById('strategy-output');
+            const outputText = document.getElementById('strategy-text');
+            const loadingIndicator = document.getElementById('loading-indicator');
+            const userPrompt = promptInput.value.trim();
+
+            if (!userPrompt) {
+                alert('Please enter a question to get a strategy!');
+                return;
+            }
+
+            // Show loading indicator and clear previous text
+            outputDiv.classList.remove('hidden');
+            loadingIndicator.classList.remove('hidden');
+            outputText.textContent = '';
+
+            // Construct the full prompt for the LLM
+            const fullPrompt = `You are a Tic-Tac-Toe expert. Provide a concise and helpful strategy based on the following user query: "${userPrompt}". Your response should be focused purely on Tic-Tac-Toe.`;
+
+            let chatHistory = [];
+            chatHistory.push({ role: "user", parts: [{ text: fullPrompt }] });
+
+            const payload = { contents: chatHistory };
+            const apiKey = "" 
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API call failed with status: ${response.status}`);
+                }
+
+                const result = await response.json();
+
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    outputText.textContent = text;
+                } else {
+                    outputText.textContent = "Sorry, I couldn't generate a strategy at this time. Please try again.";
+                }
+            } catch (error) {
+                console.error('Error fetching strategy:', error);
+                outputText.textContent = `An error occurred: ${error.message}. Please check the console for more details.`;
+            } finally {
+                loadingIndicator.classList.add('hidden');
+            }
+        });
+    </script>
 </body>
 </html>
